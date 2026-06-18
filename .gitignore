@@ -1,0 +1,15 @@
+# Local configuration
+.env
+
+# Execution log
+email_log.txt
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
